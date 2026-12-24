@@ -2,7 +2,7 @@
 
 A Java program that simulates rising water on a 2D terrain grid. Given a water height, it determines which cells flood, how much land remains, how much land is lost between two water levels, and how many separate islands are left.
 
-Rutgers CS 112 (Data Structures) assignment, Summer 2024 **[confirm term; individual or partner project]**. The assignment idea comes from Keith Schwarz's Nifty Stanford assignment, and the starter code (terrain loading, driver, `GridLocation`, `WeightedQuickUnionUF`) was provided by the course (Vian Miranda, Rutgers). I implemented the methods in `RisingTides.java`.
+Rutgers CS 112 (Data Structures) assignment, Summer 2024. The assignment idea comes from Keith Schwarz's Nifty Stanford assignment, and the starter code (terrain loading, driver, `GridLocation`, `WeightedQuickUnionUF`) was provided by the course (Vian Miranda, Rutgers). I implemented the methods in `RisingTides.java`.
 
 ## What I implemented
 
@@ -81,7 +81,6 @@ Visible land: 12 cells, islands: 3.
 - Matching the structure to the question: BFS for "what can the water reach," and union-find for "how many separate groups."
 - Working with 2D arrays, including bounds checks at the edges of the grid.
 - Why connectivity rules matter: using 4 directions for water and 8 for land changes the answers.
-- **[Add anything you struggled with or are proud of.]**
 
 ## Possible improvements
 
@@ -91,4 +90,4 @@ Visible land: 12 cells, islands: 3.
 ## Files
 
 - `RisingTides.java`: my implementation
-- Provided by the course: `Terrain`, `GridLocation`, `WeightedQuickUnionUF`, the driver, and the terrain data files **[confirm the list]**
+- Provided by the course: `Terrain`, `GridLocation`, `WeightedQuickUnionUF`, the driver, and the terrain data files
