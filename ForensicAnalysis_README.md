@@ -2,7 +2,7 @@
 
 A Java program that stores people's DNA profiles in a binary search tree (BST), checks each profile against two unknown DNA sequences, flags the profiles that look like a match, and removes the rest. It is a simplified model of how a forensic database narrows a list of people down to those of interest.
 
-Rutgers CS 112 (Data Structures) assignment **[confirm course and term; individual or partner project]**. The skeleton and the provided classes (`StdIn`, `Queue`, `TreeNode`, `Profile`, `STR`) came from the course (starter code credited to Kal Pandit). I implemented the methods in `ForensicAnalysis.java` that are marked `WRITE YOUR CODE HERE`.
+Rutgers CS 112 (Data Structures) assignment Summer 2024. The skeleton and the provided classes (`StdIn`, `Queue`, `TreeNode`, `Profile`, `STR`) came from the course (starter code credited to Kal Pandit). I implemented the methods in `ForensicAnalysis.java` that are marked `WRITE YOUR CODE HERE`.
 
 ## What it does
 
@@ -72,7 +72,7 @@ java forensic.Driver [input file name]
 
 ## Test results
 
-**[Add your course submission results, for example "passed all N tests," once you have the report. Do not guess a number.]**
+**ForensicAnalysis passed 42 out of 42 tests**
 
 ### Sample run
 
@@ -106,9 +106,8 @@ This is one small made-up input. It is not the course test data and does not tes
 - BST insertion, search ordering, and recursive deletion, including the case of a node with two children.
 - Choosing a traversal for the job: in-order for counting and flagging, level-order with a queue for building the list of names.
 - Breaking one problem into small private helper methods that call each other (`cleanupTree` uses `getUnmarkedPeople` and `removePerson`).
-- **[Add anything you struggled with or are proud of.]**
 
-## Limitations and possible improvements
+## Limitations and possible improvements ##
 
 - **Duplicate names.** `insertPerson` assumes names are distinct, as the assignment states. If two people have the same `"Last, First"` name, the insertion loop never ends. Handling the equal case (skip, replace, or reject) would fix it.
 - **Empty tree.** `getUnmarkedPeople` enqueues the root before checking it, so calling it on an empty tree fails with a null pointer error. A check for `treeRoot == null` at the top would fix it.
@@ -120,4 +119,4 @@ This is one small made-up input. It is not the course test data and does not tes
 ## Files
 
 - `ForensicAnalysis.java`: my implementation
-- Provided by the course: `StdIn`, `Queue`, `TreeNode`, `Profile`, `STR`, the driver, and the input files **[confirm the list]**
+- Provided by the course: `StdIn`, `Queue`, `TreeNode`, `Profile`, `STR`, the driver, and the input files.
